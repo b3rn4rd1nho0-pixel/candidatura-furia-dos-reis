@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fúria dos Reis | Candidatura</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;800&family=Press+Start+2P&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Efeito de brasas no fundo -->
+  <div class="embers"></div>
+
+  <div class="form-container" id="form-box">
+    <div class="header">
+      <p class="bem-vindo">Bem-vindo à</p>
+      <h1 class="titulo-fogo">Fúria dos Reis</h1>
+      <p class="subtitulo">Candidatura para o RPG</p>
+    </div>
+
+    <form id="formulario">
+      <div class="pergunta-group">
+        <label>1. Qual personagem você deseja interpretar?</label>
+        <input type="text" id="q1" required>
+      </div>
+
+      <div class="pergunta-group">
+        <label>2. Por que você deseja interpretar este personagem?</label>
+        <textarea id="q2" rows="3" required></textarea>
+      </div>
+
+      <div class="pergunta-group">
+        <label>3. O que faz você acreditar que possui a capacidade de representar adequadamente a personalidade e a importância desse personagem?</label>
+        <textarea id="q3" rows="3" required></textarea>
+      </div>
+
+      <div class="pergunta-group">
+        <label>4. Como você descreveria a personalidade do personagem, considerando suas virtudes, defeitos, ambições e contradições?</label>
+        <textarea id="q4" rows="3" required></textarea>
+      </div>
+
+      <div class="pergunta-group">
+        <label>5. Como você interpretaria o personagem diante de uma situação em que seus interesses pessoais entrassem em conflito com seus deveres familiares?</label>
+        <textarea id="q5" rows="3" required></textarea>
+      </div>
+
+      <div class="pergunta-group">
+        <label>6. Quais são seus principais objetivos e planos para o personagem caso sua candidatura seja aprovada?</label>
+        <textarea id="q6" rows="3" required></textarea>
+      </div>
+
+      <div class="pergunta-group">
+        <label>7. Como pretende desenvolver as relações políticas, familiares e pessoais do personagem dentro do RPG?</label>
+        <textarea id="q7" rows="3" required></textarea>
+      </div>
+
+      <div class="pergunta-group">
+        <label>8. Qual é sua disponibilidade para manter o personagem ativo e desenvolver interações com outros participantes?</label>
+        <input type="text" id="q8" required>
+      </div>
+
+      <div class="pergunta-group">
+        <label>9. Por que você acredita que deveria ser escolhido para esta vaga e qual legado narrativo gostaria de deixar com sua interpretação?</label>
+        <textarea id="q9" rows="3" required></textarea>
+      </div>
+
+      <div class="pergunta-group">
+        <label>10. Qual seu username do Discord?</label>
+        <input type="text" id="q10" placeholder="Ex: nome#1234 ou @nome" required>
+      </div>
+
+      <button type="submit" class="btn-enviar" id="btn-enviar">Enviar Candidatura</button>
+    </form>
+  </div>
+
+  <!-- Tela de Sucesso -->
+  <div class="form-container success-box" id="success-box" style="display: none;">
+    <h2>Corvo Enviado! 🦅</h2>
+    <p>Sua candidatura foi entregue aos Lordes responsáveis.</p>
+    <p class="aviso">Aguarde, pois o resultado será enviado diretamente na sua DM do Discord.</p>
+    <button onclick="location.reload()" class="btn-enviar" style="margin-top: 20px;">Fazer nova candidatura</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
